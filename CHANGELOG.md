@@ -1,11 +1,6 @@
 # CHANGELOG
 
-> 项目：ClassFlow 系统优化与完善（A1 名单健壮性 + A4 答题统计增强）
-> 记录范围：Week 14–15。按阶段五任务 C 的要求写清楚改动文件、原因、验证命令与结果。
-
----
-
-## [Week 15] — 2026-12-13
+## [Week 15] — 2026-12-18
 
 ### 改动文件
 
@@ -109,5 +104,3 @@ $ node verify/build.js
 $ node verify/verify.js
 6/6 checks passed
 ```
-
-无头浏览器逐页截图确认 D1/D2/D3/验证记录/演示五个标签页正常，Mermaid 图真实渲染。
